@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login administrativo - Cardápio Escolar</title>
+    <link rel="stylesheet" href="ajustes.css">
+</head>
+<body>
+    <main>
+        <section class="login-card">
+            <h1>Área administrativa</h1>
+            <p>Entre com seu e-mail e senha para editar os lanches.</p>
+
+            <form id="formLogin">
+                <label for="email">E-mail</label>
+                <input id="email" type="email" required autocomplete="username">
+
+                <label for="senha">Senha</label>
+                <input id="senha" type="password" required
+                       autocomplete="current-password">
+
+                <button type="submit">Entrar</button>
+                <p id="mensagemLogin" role="status"></p>
+            </form>
+
+            <a href="estética.html">Voltar ao cardápio público</a>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.js"></script>
+    <script src="login.js"></script>
+</body>
+</html>
