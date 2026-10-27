@@ -47,6 +47,22 @@ nav {
     top: 0;
     z-index: 10;
 }
+.cabecalho-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.cabecalho-logo h1 {
+    margin: 0;
+}
 
 nav a {
     color: #2e7d32;
@@ -217,4 +233,122 @@ footer p:last-child {
     .aviso {
         padding: 25px 18px;
     }
+
+/* ===== Página de login administrativo ===== */
+
+.pagina-login .login-container {
+    width: 100%;
+    max-width: 440px;
+    margin: 45px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.pagina-login .login-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    border: 1px solid #dce8dc;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+}
+
+.pagina-login .login-card h2 {
+    color: #2e7d32;
+    text-align: center;
+    margin-top: 0;
+}
+
+.pagina-login .login-descricao {
+    color: #5f6f60;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.pagina-login .campo-login {
+    margin-bottom: 18px;
+}
+
+.pagina-login .campo-login label {
+    display: block;
+    margin-bottom: 7px;
+    color: #344237;
+    font-weight: bold;
+}
+
+.pagina-login .campo-login input {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #b8cdb8;
+    border-radius: 8px;
+    background: #f9fcf9;
+    color: #344237;
+    font: inherit;
+}
+
+.pagina-login .campo-login input:focus {
+    outline: 2px solid #81c784;
+    border-color: #2e7d32;
+}
+
+.pagina-login .botao-login {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2e7d32;
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.pagina-login .botao-login:hover {
+    background: #1b5e20;
+}
+
+.pagina-login .mensagem-login {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.pagina-login .voltar-cardapio {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: #2e7d32;
+    text-decoration: none;
+}
+
+.pagina-login .voltar-cardapio:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .pagina-login .login-container {
+        margin: 25px auto;
+    }
+
+    .pagina-login .login-card {
+        padding: 22px;
+    }
+
+    .pagina-login .cabecalho-logo {
+        gap: 10px;
+    }
+
+    .pagina-login .logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .pagina-login .cabecalho-logo h1 {
+        font-size: 1.4rem;
+    }
+}
+
 }

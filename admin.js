@@ -10,12 +10,12 @@ async function iniciarAreaAdmin() {
 
     const botaoSair = document.createElement("button");
     botaoSair.type = "button";
-    botaoSair.textContent = "Sair da área administrativa";
+    botaoSair.textContent = "Voltar para o cardápio público";
     document.querySelector("main")?.prepend(botaoSair);
 
     botaoSair.addEventListener("click", async () => {
         await clienteSupabase.auth.signOut();
-        window.location.replace("login.html");
+        window.location.replace("estética.html");
     });
 
     const { data, error } = await clienteSupabase
