@@ -15,7 +15,7 @@ async function iniciarAreaAdmin() {
 
     botaoSair.addEventListener("click", async () => {
         await clienteSupabase.auth.signOut();
-        window.location.replace("estética.html");
+        window.location.replace("index.html");
     });
 
     const { data, error } = await clienteSupabase
